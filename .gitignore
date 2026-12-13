@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.vscode/
+app_backup.py
+online+retail.zip
